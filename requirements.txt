@@ -1,0 +1,9 @@
+# Tested with Python 3.12: librosa 1.0.1, scikit-learn 1.9.1, TensorFlow 2.21.0.
+librosa
+numpy
+scikit-learn
+matplotlib
+seaborn
+tqdm
+joblib
+tensorflow
